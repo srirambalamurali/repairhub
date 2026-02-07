@@ -180,7 +180,7 @@ export async function registerRoutes(
   });
   
   // === AI RECOMMENDATIONS ===
-  app.post(api.serviceRequests.recommendations.path, async (req, res) => {
+  app.post(api.serviceRequests.recommendWorkers.path, async (req, res) => {
       // Mock AI recommendation for MVP or hook up to real OpenAI if needed
       // For now, simple DB search matches
       const { description, location, serviceType } = req.body;

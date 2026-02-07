@@ -7,15 +7,10 @@ import { z } from "zod";
 export * from "./models/auth";
 import { users } from "./models/auth";
 
-// === TABLE DEFINITIONS ===
+// Import Chat tables (Replit AI Integrations)
+export * from "./models/chat";
 
-// Extend users table via a separate profile table or just use metadata? 
-// Replit Auth controls 'users' table structure. We should add a 'profiles' table or similar if we need more fields,
-// OR we can rely on `users` table from auth model if we can extend it. 
-// The auth model provided has: id, email, firstName, lastName, profileImageUrl, createdAt, updatedAt.
-// The user wants: "role" (User, Worker, Admin), "bio", "skills", "location", "hourlyRate".
-// We can't easily modify the `users` table from the blueprint without risking issues if the blueprint updates.
-// Better to create a `profiles` table linked 1:1 to `users`.
+// === TABLE DEFINITIONS ===
 
 export const profiles = pgTable("profiles", {
   id: serial("id").primaryKey(),
