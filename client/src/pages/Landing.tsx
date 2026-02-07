@@ -13,12 +13,12 @@ export default function Landing() {
             RepairHub
           </div>
           <div className="flex items-center gap-4">
-            <Link href="/api/login">
+            <a href="/api/login">
               <Button variant="ghost" className="hidden sm:flex">Log In</Button>
-            </Link>
-            <Link href="/api/login">
+            </a>
+            <a href="/api/login">
               <Button>Get Started</Button>
-            </Link>
+            </a>
           </div>
         </div>
       </header>
@@ -42,16 +42,16 @@ export default function Landing() {
               Enterprise-grade reliability for your everyday needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in fade-in slide-in-from-bottom-10 duration-700 delay-300">
-              <Link href="/api/login">
+              <a href="/api/login">
                 <Button size="lg" className="h-14 px-8 text-lg rounded-full shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all">
                   Find a Professional <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
-              </Link>
-              <Link href="/api/login">
+              </a>
+              <a href="/api/login">
                 <Button size="lg" variant="outline" className="h-14 px-8 text-lg rounded-full bg-background/50 backdrop-blur hover:bg-background">
                   Join as a Pro
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -110,11 +110,11 @@ export default function Landing() {
               <p className="text-white/80 text-lg mb-8">
                 Join thousands of satisfied homeowners who trust RepairHub for their maintenance needs.
               </p>
-              <Link href="/api/login">
+              <a href="/api/login">
                 <Button size="lg" className="bg-white text-primary hover:bg-white/90">
                   Get Started Today
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
         </div>
