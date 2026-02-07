@@ -1,0 +1,155 @@
+You are a senior enterprise full-stack architect, React lead, Django backend engineer, and system designer.
+
+Build a production-ready, scalable web application named
+**RepairHub – Smart Connections for Everyday Home Repairs**.
+
+The system must follow enterprise standards, clean architecture, separation of concerns, and industry best practices.
+
+--------------------------------------------------
+TECH STACK (STRICT)
+--------------------------------------------------
+
+Frontend (Client Application):
+- React (latest stable version)
+- Functional components with Hooks
+- React Router for navigation
+- Axios for API communication
+- Bootstrap 5 + custom CSS
+- Fully responsive, mobile-first UI
+- Clean component-based architecture
+
+Backend (Server Application):
+- Python 3
+- Django + Django REST Framework (DRF)
+- RESTful API design
+- Token-based authentication
+- Role-based authorization (User, Worker, Admin)
+
+Database:
+- SQLite (design schema scalable to PostgreSQL)
+
+--------------------------------------------------
+APPLICATION ARCHITECTURE
+--------------------------------------------------
+- Frontend and backend must be completely decoupled
+- React consumes APIs exposed by Django REST Framework
+- Stateless backend with secure token-based auth
+- Clear API versioning (e.g., /api/v1/)
+- Enterprise folder and naming conventions
+
+--------------------------------------------------
+SYSTEM MODULES (MANDATORY)
+--------------------------------------------------
+
+1. Authentication & Authorization Module
+   - User, Worker, Admin roles
+   - Registration and login APIs
+   - Token-based authentication
+   - Protected routes in React
+   - Secure password handling
+
+2. User Management Module
+   - User profile management
+   - Service request creation
+   - View assigned workers
+   - View service history
+
+3. Worker Management Module
+   - Worker profile with skills & experience
+   - Availability management
+   - Accept / reject service requests
+   - View assigned jobs
+
+4. Service Request & Booking Module
+   - Create service requests
+   - Worker assignment workflow
+   - Booking status lifecycle:
+     Requested → Accepted → In Progress → Completed
+
+5. Location-Based Search Module
+   - Filter workers by location
+   - Filter by service type
+   - Optimized backend queries
+
+6. Rating & Feedback Module
+   - Post-service ratings
+   - Worker reviews
+   - Rating-based sorting
+
+7. Admin Management Module
+   - Admin dashboard
+   - User & worker management
+   - Worker verification / suspension
+   - System monitoring
+
+8. Notification Module
+   - Booking and status notifications
+   - Backend-driven notification logic
+   - Frontend notification UI
+
+9. AI/ML Recommendation Module (Optional Enhancement)
+   - Recommend workers based on:
+     - Location proximity
+     - Ratings
+   - Simple cost estimation logic
+   - AI logic separated as a service layer
+
+10. Database & Data Management Module
+    - Normalized schema
+    - Clear relationships
+    - Scalable design
+
+--------------------------------------------------
+FRONTEND REQUIREMENTS (REACT)
+--------------------------------------------------
+- Component-based architecture
+- Reusable UI components
+- Protected routes based on role
+- Centralized API service layer
+- Clean state management (Context API or lightweight approach)
+- Form validation & error handling
+- Professional enterprise UI design
+
+--------------------------------------------------
+BACKEND REQUIREMENTS (DJANGO + DRF)
+--------------------------------------------------
+- Modular Django apps (auth, users, workers, services, bookings, reviews, admin)
+- RESTful APIs with serializers
+- JWT or Token authentication
+- Permissions and throttling
+- Clean service layer logic
+
+--------------------------------------------------
+DELIVERABLES
+--------------------------------------------------
+Provide:
+1. System architecture explanation
+2. Frontend folder structure (React)
+3. Backend folder structure (Django)
+4. API endpoint list (with methods)
+5. Database models
+6. Authentication & authorization flow
+7. Sample API requests/responses
+8. React component breakdown
+9. AI/ML logic explanation
+10. Deployment-ready notes
+
+--------------------------------------------------
+QUALITY STANDARDS
+--------------------------------------------------
+- Production-ready code
+- Scalable architecture
+- Secure by design
+- Clean UI/UX
+- Industry-level documentation
+
+--------------------------------------------------
+OUTPUT FORMAT
+--------------------------------------------------
+- Step-by-step build process
+- Code blocks where necessary
+- Clear explanations
+- No pseudo-code or placeholders
+- Assume enterprise code review
+
+Build the complete system end-to-end.
